@@ -22,4 +22,4 @@ RoastMod is a mod of Espresso, Espresso is a mod of PenguinMod, PenguinMod is a 
 # Note
 Mods of RoastMod may be discontinued.
 # Another Note
-the RoastMod extension gallery is [here](https://roastmod.github.io/RoastMod-Extensions)
+the RoastMod extension gallery is [here](https://roastmod.github.io/RoastMod-Extensions).
